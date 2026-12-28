@@ -14,7 +14,7 @@ i love all of my friends dearly
 especially my party (ˆ ̳- ·̫ - ̳ˆ )◞❤︎
 
    
-‎ ‎ [prns page](https://pronouns.cc/@cupidskiss)　　[fluffle](https://fluffle.cc/coilshot)
+‎ ‎ [prns page](https://pronouns.cc/@cupidskiss)　　[nottie](https://nottie.cc/kitty)
 
 <p align="center">
   <a href="https://github.com/vodkasour">
